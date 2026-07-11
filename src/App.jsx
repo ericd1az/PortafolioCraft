@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence } from 'framer-motion'
 import './App.css'
-import screen1 from '../screen1.webp'
-import screen2 from '../screen2.webp'
-import screen3 from '../screen3.webp'
+import screen1 from './assets/images/backgrounds/screen1.webp'
+import screen2 from './assets/images/backgrounds/screen2.webp'
+import screen3 from './assets/images/backgrounds/screen3.webp'
 import { contactInfo } from './data/contact'
 import { profileInfo } from './data/profile'
 import { projects } from './data/projects'
@@ -135,7 +135,7 @@ function App() {
         )}
 
         {screen === 'project' && activeProject && (
-          <ProjectBook key="project" project={activeProject} />
+          <ProjectBook key="project" project={activeProject} onOpenMenu={() => setEscapeOpen(true)} />
         )}
 
         {screen === 'multiplayer' && (

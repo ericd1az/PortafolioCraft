@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import playerSkin from '../../pupudin.png'
+import playerSkin from '../assets/images/skin/pupudin.png'
 import PixelButton from './PixelButton'
 import PlayerSkin from './PlayerSkin'
 

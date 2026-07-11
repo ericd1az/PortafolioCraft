@@ -329,7 +329,7 @@ input {
   width: var(--profile-face-size);
   height: var(--profile-face-size);
   border: 3px solid #fff;
-  background-image: url('../pupudin.png');
+  background-image: url('./assets/images/skin/pupudin.png');
   background-position:
     calc(var(--profile-face-size) * -1)
     calc(var(--profile-face-size) * -1);
@@ -902,10 +902,24 @@ input {
 
 .project-exit-hint {
   margin: -0.35rem 0 0;
+  border: 0;
+  background: transparent;
   color: rgba(255, 255, 255, 0.72);
+  cursor: pointer;
+  font: inherit;
   font-size: clamp(0.75rem, 1.6vw, 0.95rem);
+  padding: 0;
   text-align: center;
   text-shadow: 2px 2px 0 #111;
+}
+
+.project-exit-hint:hover,
+.project-exit-hint:focus-visible {
+  color: #fff;
+}
+
+.project-exit-hint__mobile {
+  display: none;
 }
 
 .pause-layer,
@@ -1360,6 +1374,14 @@ input {
 
   .book-arrow--next {
     right: 1.5rem;
+  }
+
+  .project-exit-hint__desktop {
+    display: none;
+  }
+
+  .project-exit-hint__mobile {
+    display: inline;
   }
 }
 

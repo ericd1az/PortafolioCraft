@@ -19,7 +19,7 @@ const pageVariants = {
   }),
 }
 
-function ProjectBook({ project }) {
+function ProjectBook({ project, onOpenMenu }) {
   const [page, setPage] = useState(1)
   const [direction, setDirection] = useState(1)
   const hasGallery = Boolean(project.gallery?.length)
@@ -143,7 +143,10 @@ function ProjectBook({ project }) {
         </button>
       </motion.div>
 
-      <p className="project-exit-hint">Presiona ESC para salir del proyecto</p>
+      <button className="project-exit-hint" type="button" onClick={onOpenMenu}>
+        <span className="project-exit-hint__desktop">Presiona ESC para salir del proyecto</span>
+        <span className="project-exit-hint__mobile">Toca aqui para salir del proyecto</span>
+      </button>
     </motion.section>
   )
 }
